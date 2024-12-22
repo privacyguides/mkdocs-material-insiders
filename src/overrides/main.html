@@ -36,6 +36,12 @@
 <!-- Announcement bar -->
 {% block announce %}
   For updates follow <strong>@squidfunk</strong> on
+  <a href="https://bsky.app/profile/squidfunk.bsky.social">
+    <span class="twemoji bluesky">
+      {% include ".icons/fontawesome/brands/bluesky.svg" %}
+    </span>
+    <strong>Bluesky</strong>
+  </a>,
   <a rel="me" href="https://fosstodon.org/@squidfunk">
     <span class="twemoji mastodon">
       {% include ".icons/fontawesome/brands/mastodon.svg" %}
@@ -47,8 +53,9 @@
     <span class="twemoji twitter">
       {% include ".icons/fontawesome/brands/x-twitter.svg" %}
     </span>
-    <strong>X</strong> (Twitter)
-  </a>
+    <strong>X</strong>
+  </a>.
+
 {% endblock %}
 
 <!-- Theme-related JavaScript -->
