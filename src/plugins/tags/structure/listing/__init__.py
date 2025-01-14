@@ -138,8 +138,12 @@ class Listing:
         # If the listing should only include tags within the current scope, we
         # check if the page is a child of the page the listing is embedded in
         if self.config.scope:
-            base = posixpath.dirname(posixpath.normpath(self.page.url))
-            if not mapping.item.url.startswith(posixpath.join(base, "")):
+            assert isinstance(mapping.item, Page)
+            # Note that we must use `File.src_uri` here, or we won't be able to
+            # detect the difference between pages, and index pages in sections,
+            # as `foo/index.md` and `foo.md` look the same when using `Page.url`
+            base = posixpath.dirname(posixpath.normpath(self.page.file.src_uri))
+            if not mapping.item.file.src_uri.startswith(posixpath.join(base, "")):
                 return iter([])
 
         # If an exclusion list is given, expand each tag to check if the tag
