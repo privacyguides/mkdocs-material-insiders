@@ -135,6 +135,8 @@ plugins:
         - git-committers:
             repository: squidfunk/mkdocs-material
             token: !ENV GH_TOKEN
+            exclude_committers:
+              - web-flow
         - optimize
         - minify:
             minify_html: true
