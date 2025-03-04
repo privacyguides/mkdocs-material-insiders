@@ -175,6 +175,10 @@ export function mountLink(
   ))
     return EMPTY
 
+  // Remove title, as it will overlay the instant preview, and we want to give
+  // instant previews precedence over titles – see https://t.ly/o0_Rk
+  el.removeAttribute("title")
+
   const active$ =
     combineLatest([
       watchElementFocus(el),

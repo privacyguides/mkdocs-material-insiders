@@ -123,7 +123,7 @@ export function mountContent(
       .map(child => mountCodeBlock(child, { target$, print$ })),
 
     // Links
-    ...getElements("a:not([title])", el)
+    ...getElements("a", el)
       .map(child => mountLink(child, dependencies)),
 
     // Mermaid diagrams
@@ -143,7 +143,7 @@ export function mountContent(
       .map(child => mountContentTabs(child, { viewport$, target$ })),
 
     // Tooltips
-    ...getElements("[title]", el)
+    ...getElements("[title]:not([data-preview])", el)
       .filter(() => feature("content.tooltips"))
       .map(child => mountInlineTooltip2(child, { viewport$ })),
 
