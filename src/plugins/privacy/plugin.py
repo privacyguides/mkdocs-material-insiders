@@ -235,7 +235,8 @@ class PrivacyPlugin(BasePlugin[PrivacyConfig]):
             # Otherwise just copy external asset to output directory, if we
             # haven't handed control to MkDocs in `on_env` before
             elif file not in self.assets_done:
-                file.copy_file()
+                if os.path.exists(str(file.abs_src_path)):
+                    file.copy_file()
 
         # Reconcile concurrent jobs for the last time, so the plugins following
         # in the build process always have a consistent state to work with
