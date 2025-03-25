@@ -16,7 +16,7 @@
   {{ _.style }}
 {% endif %}
 {% if config.theme.icon.annotation %}
-{% set _ = namespace(style = "\x3cstyle\x3e:root{") %}
+  {% set _ = namespace(style = "\x3cstyle\x3e:root{") %}
   {% import ".icons/" ~ config.theme.icon.annotation ~ ".svg" as icon %}
   {% set _.style = _.style ~
     "--md-annotation-icon:" ~
