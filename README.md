@@ -138,26 +138,17 @@
   <a href="https://civicactions.com/" target=_blank><img
     src="https://raw.githubusercontent.com/squidfunk/mkdocs-material/master/.github/assets/sponsors/sponsor-civic-actions.png" height="58"
   /></a>
-  <a href="https://bitcrowd.net/" target=_blank><img
-    src="https://raw.githubusercontent.com/squidfunk/mkdocs-material/master/.github/assets/sponsors/sponsor-bitcrowd.png" height="58"
-  /></a>
   <a href="https://getscreen.me/" target=_blank><img
     src="https://raw.githubusercontent.com/squidfunk/mkdocs-material/master/.github/assets/sponsors/sponsor-getscreenme.png" height="58"
   /></a>
   <a href="https://botcity.dev/" target=_blank><img
     src="https://raw.githubusercontent.com/squidfunk/mkdocs-material/master/.github/assets/sponsors/sponsor-botcity.png" height="58"
   /></a>
-  <a href="https://www.springernature.com/gp" target=_blank><img
-    src="https://raw.githubusercontent.com/squidfunk/mkdocs-material/master/.github/assets/sponsors/sponsor-sn-technology.png" height="58"
-  /></a>
   <a href="https://kolena.io/" target=_blank><img
     src="https://raw.githubusercontent.com/squidfunk/mkdocs-material/master/.github/assets/sponsors/sponsor-kolena.png" height="58"
   /></a>
   <a href="https://www.evergiving.com/" target=_blank><img
     src="https://raw.githubusercontent.com/squidfunk/mkdocs-material/master/.github/assets/sponsors/sponsor-evergiving.png" height="58"
-  /></a>
-  <a href="https://koor.tech/" target=_blank><img
-    src="https://raw.githubusercontent.com/squidfunk/mkdocs-material/master/.github/assets/sponsors/sponsor-koor.png" height="58"
   /></a>
   <a href="https://astral.sh/" target=_blank><img
     src="https://raw.githubusercontent.com/squidfunk/mkdocs-material/master/.github/assets/sponsors/sponsor-astral.png" height="58"
@@ -303,6 +294,7 @@ For detailed installation instructions, configuration options, and a demo, visit
 [CentOS](https://docs.infra.centos.org/),
 [Crystal](https://crystal-lang.org/reference/),
 [eBPF](https://ebpf-go.dev/),
+[ejabberd](https://docs.ejabberd.im/),
 [Electron](https://www.electron.build/),
 [FastAPI](https://fastapi.tiangolo.com/),
 [FlatBuffers](https://flatbuffers.dev/),
