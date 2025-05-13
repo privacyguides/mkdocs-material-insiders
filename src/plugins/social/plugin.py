@@ -531,7 +531,9 @@ class SocialPlugin(BasePlugin[SocialConfig]):
 
         # Rasterize vector image given by icon to match the size of the
         # input image, resize it and render it on top of the input image
-        image = Image.open(BytesIO(svg2png(data, output_width = input.width)))
+        image = Image.open(BytesIO(
+            svg2png(data.encode("utf-8"), output_width = input.width)
+        ))
         input.alpha_composite(_resize_contain(image.convert("RGBA"), input))
 
         # Return image with icon
