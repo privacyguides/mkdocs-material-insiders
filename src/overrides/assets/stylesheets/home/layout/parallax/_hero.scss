@@ -21,6 +21,21 @@
 ////
 
 // ----------------------------------------------------------------------------
+// Keyframes
+// ----------------------------------------------------------------------------
+
+// Animate scroll-down arrow
+@keyframes bounce {
+  0% {
+    transform: translateY(0) translateZ(0);
+  }
+
+  50% {
+    transform: translateY(-16px) translateZ(0);
+  }
+}
+
+// ----------------------------------------------------------------------------
 // Rules
 // ----------------------------------------------------------------------------
 
@@ -108,8 +123,7 @@
     }
   }
 
-  // Hero more indicator - as much as we would love to animate this indicator,
-  // if we do, it will completely occupy the GPU, which is why, argh...
+  // Hero more indicator
   &__more {
     position: absolute;
     bottom: px2rem(-48px);
@@ -118,6 +132,7 @@
     margin-left: px2rem(-12px);
     text-align: center;
     pointer-events: none;
+    animation: bounce 2000ms infinite cubic-bezier(0.4, 0, 0.2, 1);
 
     // More indicator icon
     svg {
