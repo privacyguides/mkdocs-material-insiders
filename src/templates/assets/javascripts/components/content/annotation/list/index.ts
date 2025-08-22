@@ -77,7 +77,7 @@ function findHosts(container: HTMLElement): HTMLElement[] {
 
   /* Try to determine language of code block */
   const selectors = [".c", ".c1", ".cm"]
-  if (typeof config.annotate !== "undefined") {
+  if (config.annotate && typeof config.annotate === "object") {
     const host = container.closest("[class|=language]")
     if (host) {
 
